@@ -1,0 +1,13 @@
+README.md
+setup.py
+kwsensor/__init__.py
+kwsensor/sensor.py
+kwsensor.egg-info/PKG-INFO
+kwsensor.egg-info/SOURCES.txt
+kwsensor.egg-info/dependency_links.txt
+kwsensor.egg-info/requires.txt
+kwsensor.egg-info/top_level.txt
+kwsensor/lib/kw-c-lib.dll
+kwsensor/lib/kw-c-libd.dll
+kwsensor/lib/libkw-c-lib-arm64.so
+kwsensor/lib/libkw-c-lib.so
